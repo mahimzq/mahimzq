@@ -33,7 +33,17 @@
 <!-- ╚══════════════════════════════════════════════════════════╝ -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=900&color=FF6B6B&center=true&vCenter=true&width=760&height=52&lines=Building+AI+agents+that+think+autonomously;WordPress+infrastructure+at+enterprise+scale;Automation+that+eliminates+manual+work;Founder+%40+eWebCity+%7C+United+Kingdom;%22Ship+systems+that+outlast+trends%22" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=900&color=FF6B6B&center=true&vCenter=true&width=760&height=52&lines=Building+AI+agents+that+think+autonomously;WordPress+infrastructure+at+enterprise+scale;Automation+that+eliminates+manual+work;Founder+%40+eWebCity+%7C+United+Kingdom;%22Ship+systems+that+outlast+trends%22" alt="Building AI agents, enterprise WordPress infrastructure and business automation. Founder of eWebCity, United Kingdom."/>
+</div>
+
+<div align="center">
+
+# Monir Hossain (Mahim) · Founder of eWebCity
+
+**UK-based full-stack developer building AI automation, WordPress infrastructure and scalable web platforms.**
+
+I run [eWebCity](https://ewebcity.co.uk), a UK web development agency. I build AI agents and workflow automation, custom WordPress plugins and multi-site setups, technical SEO and Core Web Vitals fixes, and full-stack apps with Next.js, React, Node.js, Django and PHP. Open source: [eWebCity Claude Code skills for SEO audits and full-stack engineering](https://github.com/mahimzq/ewebcity-claude-skills).
+
 </div>
 
 <br/>
@@ -252,13 +262,13 @@ const mahim: Developer = {
 
 <div align="center">
 
-![](https://img.shields.io/badge/AI%20Agents-Production%20Ready%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1-FF6B6B?style=for-the-badge&labelColor=0d1117)
+![AI agents: production ready](https://img.shields.io/badge/AI%20Agents-Production%20Ready%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1-FF6B6B?style=for-the-badge&labelColor=0d1117)
 
-![](https://img.shields.io/badge/WordPress-Battle%20Hardened%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1-FEC84D?style=for-the-badge&labelColor=0d1117)
+![WordPress: battle hardened](https://img.shields.io/badge/WordPress-Battle%20Hardened%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1-FEC84D?style=for-the-badge&labelColor=0d1117)
 
-![](https://img.shields.io/badge/Automation-Shipping%20Fast%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0-48CAC7?style=for-the-badge&labelColor=0d1117)
+![Automation: shipping fast](https://img.shields.io/badge/Automation-Shipping%20Fast%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0-48CAC7?style=for-the-badge&labelColor=0d1117)
 
-![](https://img.shields.io/badge/Ad%20Ecosystems-Scaling%20Now%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1-7209B7?style=for-the-badge&labelColor=0d1117)
+![Ad ecosystems: scaling now](https://img.shields.io/badge/Ad%20Ecosystems-Scaling%20Now%20%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B0%E2%96%B1%E2%96%B1%E2%96%B1%E2%96%B1-7209B7?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
